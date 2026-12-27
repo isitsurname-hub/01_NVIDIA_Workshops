@@ -1,0 +1,29 @@
+{
+  "archives": {
+    "workshop4.zip": {
+      "sha256": "75fd107bb6a8ffef80a334e06a21a91004c58769af6c53a8cab824648e49ddaf",
+      "files": 30
+    },
+    "workshop4_data.zip": {
+      "sha256": "55d233247baa3d1890f96917b0a24c5fb9a826a22c679fa6eef0c565f3503160",
+      "files": 1703
+    }
+  },
+  "notebooks": {
+    "00_jupyterlab.ipynb": "1d1bba338c51cd3d40ba2efed3b3e268acc724c62f0811de471998e2a2ddd944",
+    "01_mnist.ipynb": "c58cdf698ce8325473b41170038bd1c48e89deb5f40b40a7e4d121debb0631fa",
+    "02_asl.ipynb": "47cb54fc3315461218f1a8b09ab18e38ea0c763b1aa4100cbac8ab24385bfe5b",
+    "03_asl_cnn.ipynb": "8ebaa5f01ac026460d60557820097ec3f82c09bdec7a703c08c8647a6b2b5776",
+    "04a_asl_augmentation.ipynb": "d03238db536d2d2392693316de8ee4046af3411d2243fcea599e23c421e2b7fa",
+    "04b_asl_predictions.ipynb": "1106fc60fc6f2189e7a707cc9674e575ffb7bed172d457a91d8442e0bcd57086",
+    "05a_doggy_door.ipynb": "16c7f54cdd2daa5e5c24501482dfe9623d8fde7b954a35a3a5c51259231427c6",
+    "05b_presidential_doggy_door.ipynb": "72430843a18256bae01dbf5c2cb17c946640d9313711691bfecc1a27fbecf36f",
+    "06_nlp.ipynb": "23ce64cae9e7c0f73519c1bccdf9bfef3dde7e4b9c083297e36c031fc5d465f6",
+    "07_assessment.ipynb": "e3352dbdd0b833efb8d1878b54a5432013ec3420e610ae865bccfa970a2979b3"
+  },
+  "resources": {
+    "utils.py": "82d588b22f1e4adb31c17998508997baa11a6c990645cc598e1b450b5c58dc66",
+    "model.pth": "415f078f4514de58a284113162f786a058c280af75aabe49a524c257f12b8db3"
+  },
+  "resource_root": "../ru/"
+}

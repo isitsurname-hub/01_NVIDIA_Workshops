@@ -1,0 +1,142 @@
+[
+  {
+    "path": "01_data_processing/1_00_introduction.ipynb",
+    "executed": 4,
+    "code_cells": 4,
+    "errors": [],
+    "placeholder_cells": [],
+    "missing_images": [],
+    "sha256": "af4822c395bee336d352fe3a4e0614611b7cd394d00655bf325910db1c5dba87"
+  },
+  {
+    "path": "01_data_processing/1_01_data_loading.ipynb",
+    "executed": 63,
+    "code_cells": 63,
+    "errors": [],
+    "placeholder_cells": [],
+    "missing_images": [],
+    "sha256": "c0db46027090779829da228f91520f522531dd2ae700b3aaa231ec36667df67d"
+  },
+  {
+    "path": "01_data_processing/1_02_EDA.ipynb",
+    "executed": 27,
+    "code_cells": 27,
+    "errors": [],
+    "placeholder_cells": [],
+    "missing_images": [],
+    "sha256": "8b1587428f17d6c0fba988513394fb77677bed0bf0f3338049802e56b5e9594c"
+  },
+  {
+    "path": "01_data_processing/1_03_categorical_feature_engineering.ipynb",
+    "executed": 16,
+    "code_cells": 16,
+    "errors": [],
+    "placeholder_cells": [],
+    "missing_images": [],
+    "sha256": "e7a2dd523718c458bb257134eb075e57f91092c327fb0cc2270d9e2aecad8ec0"
+  },
+  {
+    "path": "01_data_processing/1_04_nvtabular_and_mgpu.ipynb",
+    "executed": 20,
+    "code_cells": 20,
+    "errors": [],
+    "placeholder_cells": [],
+    "missing_images": [],
+    "sha256": "e236bf78ed3a3743870f8c7e05a5871378a1246572f1816aaece631ea8d9e99a"
+  },
+  {
+    "path": "01_data_processing/memory_utilization.ipynb",
+    "executed": 6,
+    "code_cells": 6,
+    "errors": [],
+    "placeholder_cells": [],
+    "missing_images": [],
+    "sha256": "bd9de322df8949defd75898ef73b762696c416635edf09ccc315c1428e415041"
+  },
+  {
+    "path": "02_model_development/2_00_introduction.ipynb",
+    "executed": 4,
+    "code_cells": 4,
+    "errors": [],
+    "placeholder_cells": [],
+    "missing_images": [],
+    "sha256": "648f54f49b1bd84521e1b82df1c823876e69f5a412e029c994b12e3fd3e5f144"
+  },
+  {
+    "path": "02_model_development/2_01_classification_primer.ipynb",
+    "executed": 15,
+    "code_cells": 15,
+    "errors": [],
+    "placeholder_cells": [],
+    "missing_images": [],
+    "sha256": "004d18c23f915878fe6739ac97e979aa8457e84600880105537263c0e9aff2d5"
+  },
+  {
+    "path": "02_model_development/2_02_accelerated_model_development.ipynb",
+    "executed": 52,
+    "code_cells": 52,
+    "errors": [],
+    "placeholder_cells": [],
+    "missing_images": [],
+    "sha256": "39a2d627e1356036ec81ced9360836627b42945203bfb469dac2b979298a3b90"
+  },
+  {
+    "path": "02_model_development/2_03_model_tuning.ipynb",
+    "executed": 35,
+    "code_cells": 35,
+    "errors": [],
+    "placeholder_cells": [],
+    "missing_images": [],
+    "sha256": "25905010a1fece3c74941b31a24fecaa5aec1975c39e643b4025e70a0c427db8"
+  },
+  {
+    "path": "02_model_development/2_04_embedding.ipynb",
+    "executed": 17,
+    "code_cells": 17,
+    "errors": [],
+    "placeholder_cells": [],
+    "missing_images": [],
+    "sha256": "c12462b5619769f665b8501946a87310eaaa49318cd92f8ea06fdd4d95128bb8"
+  },
+  {
+    "path": "03_model_deployment/3_00_introduction.ipynb",
+    "executed": 4,
+    "code_cells": 4,
+    "errors": [],
+    "placeholder_cells": [],
+    "sha256": "7411f8e580249ba7778ab9cf8733b17895771b3f1db810d36762756c060d41f4",
+    "restored_images": [
+      "images/dask_diagnostics_1.PNG",
+      "images/dask_diagnostics_2.PNG",
+      "images/kernel.PNG"
+    ],
+    "missing_images": []
+  },
+  {
+    "path": "03_model_deployment/3_01_model_deployment_for_inference.ipynb",
+    "executed": 17,
+    "code_cells": 17,
+    "errors": [],
+    "placeholder_cells": [],
+    "missing_images": [],
+    "sha256": "3ff31a7226efa41e17757bca965d8cefad8ee0fd463492a046a83e66f3ebd58d"
+  },
+  {
+    "path": "04_assessment/4_00_introduction.ipynb",
+    "executed": 4,
+    "code_cells": 4,
+    "errors": [],
+    "placeholder_cells": [],
+    "missing_images": [],
+    "sha256": "8b9864403d859247f8feb8fc634dc7ff086995c5450db16146afd3a5811b1340"
+  },
+  {
+    "path": "04_assessment/assessment.ipynb",
+    "executed": 18,
+    "code_cells": 18,
+    "errors": [],
+    "placeholder_cells": [],
+    "missing_images": [],
+    "sha256": "5ef1d2ef9ce827860b1da95f8d2dcb94345e6152ee9fa28158bba5d936de9e47"
+  }
+]
