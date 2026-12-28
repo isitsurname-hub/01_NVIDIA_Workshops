@@ -1,0 +1,40 @@
+{
+  "archives": {
+    "workshop5.zip": {
+      "files": 498,
+      "sha256": "287ae4857f19fe047fd88a6639f714bcaeb9b2d960ff58fb628e6173f9a7a4d8"
+    },
+    "workshop5_assessment.zip": {
+      "files": 5,
+      "sha256": "4563fa8ef0200808ccae05b7457899b2b25221d2cddc68c12abd5474663a7aa9"
+    },
+    "workshop5_data.zip": {
+      "files": 25366,
+      "sha256": "8d60c3e0af9c26240a0e734183fd25c62b339aea0c1de8218494764399a424b6"
+    },
+    "workshop5_part2.zip": {
+      "files": 2031,
+      "sha256": "a308b96091331ed0e432216fb1ff68b86ee0d9c527fe9ddb12e3160098e16213"
+    },
+    "workshop5_part2_models.zip": {
+      "files": 3,
+      "sha256": "88ac5829daf693f6c6bdceb7ce4127386566fe04b4f061e8c06e90f091bb9954"
+    },
+    "workshop5_part3.zip": {
+      "files": 39,
+      "sha256": "cc8fca0e74b504261c1db3caba224f7361e12f35ebef1e77dd853ff063ffa7ad"
+    },
+    "workshop5_part3_export.zip": {
+      "files": 8,
+      "sha256": "a9fba01234ec6888198c95d1df46a0e3da2099fc9e61cf3feea8d972c5f9a011"
+    }
+  },
+  "notebooks": {
+    "00_introduction.ipynb": "f823dfc5f484dd191d421b5108943442941f787a6dddf7f8afb0354a522f49e2",
+    "01_automated_optical_inspection_and_data_exploration.ipynb": "c3b6ab626555134c629852769d7e4bb19fb130802a7e0174b1313421e821ca1a",
+    "02_model_training_with_transfer_learning.ipynb": "c163afd1fdfcd063a11e7a20873f1486cf5af08b0541c0a4b567822dac08dca7",
+    "03_model_deployment_for_inference.ipynb": "3488d0882346e9b69f336a55889d635874c8006022af55533ac4b0b87aed2f17",
+    "assessment.ipynb": "4035b70884cb4bf30c25bab7538945900f4ff7dc44fbb768323c804b84970fae",
+    "assessment_restored.ipynb": "a7518c42f70e8ff9b346e6f901f8b690df9a04c00c4b7cacca94254051e99841"
+  }
+}

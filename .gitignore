@@ -5,3 +5,18 @@ __pycache__/
 .env
 .venv/
 Thumbs.db
+
+# Workshop 5 — локальные данные, модели и настройки доступа
+/Workshop_05_CVII/Workshop_5/ru/data/
+/Workshop_05_CVII/Workshop_5/ru/ngc_assets/
+/Workshop_05_CVII/Workshop_5/ru/*/tao_project/data/**/*.jpg
+/Workshop_05_CVII/Workshop_5/ru/**/events.out.tfevents.*
+/Workshop_05_CVII/Workshop_5/ru/**/*.hdf5
+/Workshop_05_CVII/Workshop_5/ru/**/*.tlt
+/Workshop_05_CVII/Workshop_5/ru/**/*.etlt
+/Workshop_05_CVII/Workshop_5/ru/**/*.onnx
+/Workshop_05_CVII/Workshop_5/ru/**/*.engine
+/Workshop_05_CVII/Workshop_5/ru/**/*.plan
+/Workshop_05_CVII/Workshop_5/ru/**/.docker/
+/Workshop_05_CVII/Workshop_5/ru/**/.ngc/
+/Workshop_05_CVII/Workshop_5/ru/**/.tao_mounts.json

@@ -1,0 +1,9 @@
+eval_config {
+  eval_dataset_path: "/workspace/tao-experiments/data/val"
+  model_path: "/workspace/tao-experiments/classification/resnet50/weights/resnet_010.hdf5"
+  top_k: 1
+  batch_size: 32
+  n_workers: 8
+  enable_center_crop: False
+}
+##################################################

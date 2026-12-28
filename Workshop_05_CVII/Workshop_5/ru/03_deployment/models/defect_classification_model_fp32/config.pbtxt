@@ -1,0 +1,17 @@
+
+name: "defect_classification_model_fp32"
+platform: "tensorrt_plan"
+max_batch_size: 0
+input: [
+ {
+    name: "input_1"
+    data_type: TYPE_FP32
+    format: FORMAT_NCHW
+    dims: [ 3, 224, 224 ]
+  }
+]
+output: {
+    name: "predictions"
+    data_type: TYPE_FP32
+    dims: [ 2 ]
+  }
